@@ -1,0 +1,169 @@
+/* Body & Background */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 50px 0;
+    min-height: 100vh;
+    background: linear-gradient(to right, #6a11cb, #2575fc);
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+/* Container Card */
+.container {
+    width: 90%;
+    max-width: 900px;
+    background: #fff;
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+    color: #333;
+}
+
+/* Titles */
+h1 {
+    text-align: center;
+    font-size: 2.8rem;
+    font-weight: 700;
+    margin-bottom: 30px;
+    color: #2575fc;
+}
+
+h2 {
+    text-align: center;
+    margin: 30px 0 20px;
+    font-weight: 600;
+    color: #6a11cb;
+}
+
+/* Form Styling */
+form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+    margin-bottom: 40px;
+}
+
+form input, form button {
+    padding: 12px 15px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+form input:focus {
+    border-color: #2575fc;
+    box-shadow: 0 0 5px rgba(37,117,252,0.3);
+}
+
+form button {
+    background: linear-gradient(45deg, #6a11cb, #2575fc);
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+form button:hover {
+    opacity: 0.9;
+    transform: scale(1.05);
+}
+
+/* Table Styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 30px;
+}
+
+th, td {
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background: #6a11cb;
+    color: #fff;
+    font-weight: 600;
+}
+
+tr:nth-child(even) {
+    background-color: #f0f4ff;
+}
+
+tr:nth-child(odd) {
+    background-color: #ffffff;
+}
+
+tr:hover {
+    background-color: #e0e7ff;
+}
+
+/* Category Badges */
+td.category {
+    padding: 5px 12px;
+    border-radius: 12px;
+    font-weight: 500;
+    color: #fff;
+    display: inline-block;
+}
+
+td.category.Food { background: #ff6b6b; }
+td.category.Travel { background: #4ecdc4; color: #000; }
+td.category.Bills { background: #f7b731; color: #000; }
+td.category.Other { background: #a55eea; }
+
+/* Action Buttons */
+button.edit, button.delete {
+    padding: 6px 12px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button.edit {
+    background-color: #ffb142;
+    color: #fff;
+}
+
+button.edit:hover {
+    background-color: #ffa502;
+    transform: scale(1.1);
+}
+
+button.delete {
+    background-color: #ff4757;
+    color: #fff;
+}
+
+button.delete:hover {
+    background-color: #e84118;
+    transform: scale(1.1);
+}
+
+/* Summary & Chart */
+#total-expense {
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: #2575fc;
+}
+
+canvas {
+    margin-top: 20px;
+    border-radius: 15px;
+    background: #fff;
+    padding: 20px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+/* Smooth transitions */
+* {
+    transition: all 0.3s ease;
+}
+
+
